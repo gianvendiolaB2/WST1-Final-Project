@@ -360,7 +360,7 @@
     <!-- BACK TO HOMEPAGE -->
     <div class="text-center mb-4">
 
-        <a href="Homepage.php" class="btn btn-warning">
+        <a href="HomePage.php" class="btn btn-warning">
             Back to Homepage
         </a>
 
