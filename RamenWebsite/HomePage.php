@@ -1,18 +1,11 @@
 
 <?php
-if ($_SERVER["REQUEST_METHOD"] == "POST") {
-
-    $fullname = htmlspecialchars($_POST["fullname"] ?? "", ENT_QUOTES, "UTF-8");
-    $email = htmlspecialchars($_POST["email"] ?? "", ENT_QUOTES, "UTF-8");
-    $age = htmlspecialchars($_POST["age"] ?? "", ENT_QUOTES, "UTF-8");
-    $birthday = htmlspecialchars($_POST["Birthdate"] ?? "", ENT_QUOTES, "UTF-8");
-    $gender = htmlspecialchars($_POST["gender"] ?? "Not specified", ENT_QUOTES, "UTF-8");
-    $address = htmlspecialchars($_POST["address"] ?? "", ENT_QUOTES, "UTF-8");
-
-} else {
-    header("Location: NarutoWebsite.html");
-    exit;
-}
+$fullname = htmlspecialchars($_POST["fullname"] ?? "", ENT_QUOTES, "UTF-8");
+$email = htmlspecialchars($_POST["email"] ?? "", ENT_QUOTES, "UTF-8");
+$age = htmlspecialchars($_POST["age"] ?? "", ENT_QUOTES, "UTF-8");
+$birthday = htmlspecialchars($_POST["Birthdate"] ?? "", ENT_QUOTES, "UTF-8");
+$gender = htmlspecialchars($_POST["gender"] ?? "Not specified", ENT_QUOTES, "UTF-8");
+$address = htmlspecialchars($_POST["address"] ?? "", ENT_QUOTES, "UTF-8");
 ?>
 
 <!DOCTYPE html>
